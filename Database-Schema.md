@@ -53,3 +53,6 @@
 + index on `[:photo_id, :user_id], unique: true`
 
 // We don't need a separate index for `photo_id` or `user_id` because the first index adds it for us.
+// Why?
+// Instagram allows for likes on comments
+// Instagram also allows for replies to comments that look nested, **but** are actually not
