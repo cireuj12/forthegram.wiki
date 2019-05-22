@@ -44,7 +44,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `phot_id`        | integer   | not null, indexed, foreign key |             
+| `photo_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -52,4 +52,4 @@
 + `photo_id` references `photo`
 + index on `[:photo_id, :user_id], unique: true`
 
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
+// We don't need a separate index for `photo_id` or `user_id` because the first index adds it for us.
