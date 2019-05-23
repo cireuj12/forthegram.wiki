@@ -1,4 +1,4 @@
-# MVP List
+# FortheGram
 
 FortheGram, an Instagram clone, is a social media application that allows users to publicly share photos as posts that other users can like and comment on.
 
