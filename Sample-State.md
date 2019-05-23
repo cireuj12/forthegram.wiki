@@ -61,19 +61,19 @@
     }
     stories: {
         1: {
-        id: 1,
-        storyURL: "/url",
-        authorId: 11,
+           id: 1,
+           storyURL: "/url",
+           authorId: 11,
         },
         2: {
-        id: 2,
-        storyURL: "/url",
-        authorId: 25,
+           id: 2,
+           storyURL: "/url",
+           authorId: 25,
         },
         3: {
-        id: 3,
-        storyURL: "/url",
-        authorId: 11,
+           id: 3,
+           storyURL: "/url",
+           authorId: 11,
         }
     },
   ui: {
