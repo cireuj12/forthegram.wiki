@@ -58,8 +58,7 @@
         commenterId: 25,
             photoId: 3,
             },
-        }
-  },
+    }
     stories: {
         1: {
         id: 1,
