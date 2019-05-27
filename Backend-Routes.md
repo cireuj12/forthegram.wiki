@@ -34,9 +34,9 @@
 /*-----BONUS-------*/
 
 ### `stories`
-+ `GET /api/stories` - returns relevant storyies (filtered by `data`/`params`)
++ `GET /api/stories` - returns relevant stories (filtered by `data`/`params`)
 + `GET /api/stories/:id` - returns story
 + `POST /api/stories` - creates a story
 + `DELETE /api/stories/:id` - remove a story
 
-Note: Just like in actual Instagram, you cannont edit(PATCH) a story once it is posted
+Note: Just like in actual Instagram, you cannot edit(PATCH) a story once it is posted
