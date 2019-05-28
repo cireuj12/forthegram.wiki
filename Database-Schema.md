@@ -1,4 +1,4 @@
-Need to add associations:
+Need to add associations and polymorphic assocations
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
@@ -47,14 +47,14 @@ renamed from photos
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `photo_id`        | integer   | not null, indexed, foreign key |             
+| `likeable_type`   | text      | not null
+| `likeable_id`     | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + `photo_id` references `photo`
-+ index on `[:user_id, :likeable_type, :likeable_id], unique: true`
-+ polymorphic association need to add likeable
++ index on [:user_id, :likeable_type, :likeable_id]// should this be unique true?
 
 ## `follows`
 | column name       | data type | details                        |
