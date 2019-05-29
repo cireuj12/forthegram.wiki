@@ -31,8 +31,9 @@ FortheGram, an Instagram clone, is a social media application that allows users 
 
 ### 8. Production README (06/05/2018, 0.5 days)
 
----Bonuses need to be prioritized as the the project progresses.---
-Removed: Filters and Videos as bonuses
+---Bonuses need to be prioritized as the the project progresses.--- <br />
+---Removed: Filters and Videos as bonuses---
+
 ### Bonus 1 Search Users (06/04/2018, 1 day)
   + Users can search for other users through text to see that user's profile
 
