@@ -1,13 +1,15 @@
-Update as of 5/28/2019:
+Update as of 5/289/2019:
 
-* Need to finalize state and issues regarding state
+* <del>Need to finalize state and issues regarding state</del> **Finished as of 5/29/2019**
 * Need to finalize frontend and backend routes and receive PM Review
-* Need to finish backend auth - last leftoff at sessions in api folder
+* <del>Need to finish backend auth - last leftoff at sessions in api folder</del> **Finished as of 5/29/2019**
+* Need to style front end auth splash page
 
 Database adds:
-* Need to add a fullname(optional - no constraint needed) to db/schema
+* <del>Need to add a fullname(optional - no constraint needed) to db/schema</del> **Finished 5/29/2019**
 
 Code Deficiencies as of 5/28/2019:
 
-* There is no RECEIVE_SESSION_ERRORS
-* The session object should be an array?
+* <del>There is no RECEIVE_SESSION_ERRORS</del> **Finished 5/29/2019**
+* <del>The session object should be an array?</del> **Finished 5/29/2019**
+* Need to add a ternary to remove signup-form after succesfully logging in - data does post
