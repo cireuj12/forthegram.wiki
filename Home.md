@@ -1,8 +1,11 @@
-Update as of 5/28/2019
+Update as of 5/28/2019:
 
 * Need to finalize state and issues regarding state
 * Need to finalize frontend and backend routes and receive PM Review
 * Need to finish backend auth - last leftoff at sessions in api folder
+
+Database adds:
+* Add full name(fname, lname) to user db?
 
 Code Deficiencies as of 5/28/2019:
 
