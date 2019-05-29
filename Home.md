@@ -7,4 +7,4 @@ Update as of 5/28/2019
 Code Deficiencies as of 5/28/2019:
 
 * There is no RECEIVE_SESSION_ERRORS
-
+* The session object should be an array?
