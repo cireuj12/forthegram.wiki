@@ -9,7 +9,11 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
+   when logged out
   + `Splash`
+     + `SessionForm`
+   when logged in 
+     + analogous to /feed
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -19,12 +23,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `PhotoIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
-  + `PhotoIndex` Personal?
-    + `PhotoIndexItem`
+  + `UserPhotoIndex`
+    + `UserPhotoIndexItem`
 + `/photos/new`
   + `PhotoSubmissionForm`
 + `/photos/:photoId`
   + `PhotoShow`
+     + `AddCommentForm`
 + `/photos/:photoId/edit`
   + `PhotoForm`
 ## Still not done will finalize by today - EJ 5/27/2019
