@@ -8,7 +8,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
++ `GET /api/users/:id` - returns the user information
 + `POST /api/users` - sign up
 
 ### `session`
@@ -23,13 +23,14 @@
 + `DELETE /api/photos/:id` - remove a photo
 
 ### `likes`
-+ `POST /api/photos/:photo_id/likes` - like a photo
-+ `DELETE /api/photos/:photo_id/likes` - unlike a photo
++ `POST /api/likes` - like a photo or a comment
++ `DELETE /api/likes` - unlike a photo or a comment
 
 ### `comments`
 + `POST /api/photos/:photo_id/comments` - comment on a photo
-+ `EDIT /api/photos/:photo_id/comments` - edit a commented photo
-+ `DELETE /api/photos/:photo_id/comments` - comment a photo
++ `UPDATE /api/photos/:photo_id/comments/:id` - edit a commented photo
+TBD^^^
++ `DELETE /api/photos/:photo_id/comments` - delete a comment on a photo
 
 /*-----BONUS-------*/
 
