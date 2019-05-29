@@ -4,6 +4,7 @@ Need to add associations and polymorphic assocations
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
+| `fullname`        | string    | optional                  |
 | `email`           | string    | not null, indexed, does **not** need to be unique |   
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
