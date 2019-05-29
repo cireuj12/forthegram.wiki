@@ -1,4 +1,4 @@
-Update as of 5/289/2019:
+Update as of 5/29/2019:
 
 * <del>Need to finalize state and issues regarding state</del> **Finished as of 5/29/2019**
 * Need to finalize frontend and backend routes and receive PM Review
