@@ -8,7 +8,7 @@ Update as of 5/29/2019:
 Database adds:
 * <del>Need to add a fullname(optional - no constraint needed) to db/schema</del> **Finished 5/29/2019**
 
-Code Deficiencies as of 5/28/2019:
+Code Deficiencies as of 5/29/2019:
 
 * <del>There is no RECEIVE_SESSION_ERRORS</del> **Finished 5/29/2019**
 * <del>The session object should be an array?</del> **Finished 5/29/2019**
