@@ -5,7 +5,7 @@ Update as of 5/28/2019:
 * Need to finish backend auth - last leftoff at sessions in api folder
 
 Database adds:
-* Add full name(fname, lname) to user db?
+* Need to add a fullname(optional - no constraint needed) to db/schema
 
 Code Deficiencies as of 5/28/2019:
 
