@@ -2,9 +2,10 @@
 Our components are organized as follows:
 + `Root`
   + `App`
-    + `NavBar`
+    + `NavBar` does not change - heart, addphoto(or explore), and userprofile
     + (main component goes here)
-    + `Footer`
+    + `Footer` will either be on the bottom during loggedout splash and on the side when loggedin(small)
+    icons from font awesome
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
