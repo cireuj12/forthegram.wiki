@@ -4,7 +4,7 @@ Update as of 5/29/2019:
 * Need to finalize frontend and backend routes and receive PM Review
 * <del>Need to finish backend auth - last leftoff at sessions in api folder</del> **Finished as of 5/29/2019**
 * Need to style front end auth splash page
-* Unable to push into git due to `merge conflict in app/assets/javascript/bundle.js`
+* <del>Unable to push into git due to `merge conflict in app/assets/javascript/bundle.js`<del> **Finished as of 5/30/2019 morning
 
 Database adds:
 * <del>Need to add a fullname(optional - no constraint needed) to db/schema</del> **Finished 5/29/2019**
