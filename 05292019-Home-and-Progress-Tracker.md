@@ -14,3 +14,4 @@ Code Deficiencies as of 5/29/2019:
 * <del>There is no RECEIVE_SESSION_ERRORS</del> **Finished 5/29/2019**
 * <del>The session object should be an array?</del> **Finished 5/29/2019**
 * Need to add a ternary to remove signup-form after succesfully logging in - data does post, but form is retained along with the user information
+  * Even after logging out, the signup form is retained and viewable with user info.
