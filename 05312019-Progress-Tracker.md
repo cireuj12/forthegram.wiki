@@ -1,6 +1,6 @@
 ## High Level Concerns:
 * Database diagram on https://dbdiagram.io/home
-* Update Sample State
+* Address Sample State after fixing AuthRoutes
 
 ### Update as of 5/29/2019:
 
