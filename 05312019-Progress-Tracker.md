@@ -27,3 +27,9 @@
 * A new component that is rendered on the root page when the user logs in to see the nav bar and his feed
 * Need to render the proper errors for UserAuth. Whether it be invalid credentials or invalid data types.
 * Remove unnecessary css formatting in welcome page that either exists in parent div or is neccesary in child div
+
+### Update as of EOD 5/31/2019:
+* Styled the login and splash-signin pages
+* Started the Nav Bar
+* Need to start photo logic
+* Consider how to use AWS for photos
