@@ -21,3 +21,4 @@ Concerns as of 5/31/2019:
 * Need a true `splash` page - currently the html rendering(component) and the css design is living in a Greeting Container
 * Need a new component that is rendered on the root page that shows the true welcome page 
 * A new component that is rendered on the root page when the user logs in to see the nav bar and his feed
+* Need to render the proper errors for UserAuth. Whether it be invalid credentials or invalid data types.
