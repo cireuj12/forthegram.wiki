@@ -3,3 +3,14 @@
 * `gem 'jquery-rails'` needs to be accessible throughout not just in development or test
 * AuthRoutes not working in User Authentication - still able to go to login and signup pages even after being loggedin.
   * Due to issue in session and users reducer(that pushed into the state), the AuthRoute is not able to hit the session. This was checked by using getstate(logged was not used in middleware- I should add this too). The store did not have the proper data while the backend did.
+  * `{entities: {…}, session: {…}, errors: {…}}
+entities:
+users:
+undefined: {username: "hello1", email: "hello1"}
+__proto__: Object
+__proto__: Object
+errors: {session: Array(0)}
+session:
+id: undefined
+__proto__: Object
+__proto__: Object`
