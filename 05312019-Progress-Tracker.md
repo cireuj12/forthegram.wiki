@@ -1,4 +1,8 @@
-Update as of 5/29/2019:
+### High Level Needs:
+* Database diagram on https://dbdiagram.io/home
+* Update Sample State
+
+### Update as of 5/29/2019:
 
 * <del>Need to finalize state and issues regarding state</del> **Finished as of 5/29/2019**
 * Need to finalize frontend and backend routes and receive PM Review
@@ -6,17 +10,17 @@ Update as of 5/29/2019:
 * Need to style front end auth splash page
 * <del>Unable to push into git due to `merge conflict in app/assets/javascript/bundle.js`</del> **Finished as of 5/30/2019 morning
 
-Database adds:
+### Database adds:
 * <del>Need to add a fullname(optional - no constraint needed) to db/schema</del> **Finished 5/29/2019**
 
-Code Deficiencies as of 5/29/2019:
+### Code Deficiencies as of 5/29/2019:
 
 * <del>There is no RECEIVE_SESSION_ERRORS</del> **Finished 5/29/2019**
 * <del>The session object should be an array?</del> **Finished 5/29/2019**
 * Need to add a ternary to remove signup-form after succesfully logging in - data does post, but form is retained along with the user information
   * Even after logging out, the signup and login form is retained and viewable with user info filled in.
 
-Concerns as of 5/31/2019:
+### Concerns as of 5/31/2019:
 * The sign up container that is currently in the `splash` page is being rendered even after the user goes to the login or signup route
 * Need a true `splash` page - currently the html rendering(component) and the css design is living in a Greeting Container
 * Need a new component that is rendered on the root page that shows the true welcome page 
