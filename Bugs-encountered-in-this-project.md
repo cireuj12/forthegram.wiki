@@ -15,3 +15,4 @@ id: undefined
 __proto__: Object
 __proto__: Object`
   * The issue was not in the reducers, but it was in the _users  partial for the json jbuilder. I was not extracting :id and it was missing in `json.extract! user, :id, :username, :email`
+  * Fixed the issue where the splash sign up page was still loading in the login page
