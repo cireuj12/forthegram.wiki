@@ -39,5 +39,6 @@
   * Set up Post Model associations
   * Set up Posts Controller with create/show/index and corresponding views for show and index
   * Set up frontend calls
+    * Started post_api_util, need to finish actions, reducers and adjust state and entities
 * Photos in AWS
 
