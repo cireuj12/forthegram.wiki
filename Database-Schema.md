@@ -19,7 +19,7 @@ Need to add associations and polymorphic assocations
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| 'caption`            | text      | can be null
+| `caption`            | text      | can be null
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
