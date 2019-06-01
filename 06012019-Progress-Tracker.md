@@ -33,3 +33,11 @@
 * Started the Nav Bar
 * Need to start photo logic
 * Consider how to use AWS for photos
+
+### Updates as of 6/1/2019:
+* Migrated PostDB schema
+  * Set up Post Model associations
+  * Set up Posts Controller with create/show/index and corresponding views for show and index
+  * Set up frontend calls
+* Photos in AWS
+
