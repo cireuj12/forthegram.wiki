@@ -1,8 +1,10 @@
 ## High Level Concerns:
 * Database diagram on https://dbdiagram.io/home
-* Address Sample State after fixing AuthRoutes
+* <del>Address Sample State after fixing AuthRoutes</del>
+* AWS for photos
+* Optimize CSS code and remove superfluous code. Clean up divs and other containers
 
-### Update as of 5/29/2019:
+### 5/29/2019 Updates:
 
 * <del>Need to finalize state and issues regarding state</del> **Finished as of 5/29/2019**
 * Need to finalize frontend and backend routes and receive PM Review
@@ -20,7 +22,7 @@
 * Need to add a ternary to remove signup-form after succesfully logging in - data does post, but form is retained along with the user information
   * Even after logging out, the signup and login form is retained and viewable with user info filled in.
 
-### Update as of 5/31/2019:
+### 5/31/2019 Updates:
 * The sign up container that is currently in the `splash` page is being rendered even after the user goes to the login or signup route
 * Need a true `splash` page - currently the html rendering(component) and the css design is living in a Greeting Container
 * Need a new component that is rendered on the root page that shows the true welcome page 
@@ -28,18 +30,19 @@
 * Need to render the proper errors for UserAuth. Whether it be invalid credentials or invalid data types.
 * Remove unnecessary css formatting in welcome page that either exists in parent div or is neccesary in child div
 
-### Update as of EOD 5/31/2019:
+### 5/31/2019 EOD Updates:
 * Styled the login and splash-signin pages
 * Started the Nav Bar
 * Need to start photo logic
 * Consider how to use AWS for photos
 
-### Updates as of 6/1/2019:
+### 6/1/2019 Updates:
 * Migrated Post table into schema
   * Set up Post Model associations
   * Set up Posts Controller with create/show/index and corresponding views for show and index
   * Set up frontend calls
     * Started post_api_util, need to finish actions, reducers and adjust state and entities
 
-### Photos in AWS
+### 6/3/2019 Updates
+* Photos in AWS
 
