@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    photos: {
+    posts: {
       1: {
         id: 1,
         photoURL: "/url",
