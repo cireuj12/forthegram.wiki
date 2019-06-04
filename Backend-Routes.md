@@ -15,12 +15,12 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `photos`
-+ `GET /api/photos` - returns relevant photos (filtered by `data`/`params`)
-+ `GET /api/photos/:id` - returns photo
-+ `POST /api/photos` - creates a photo
-+ `PATCH /api/photos/:id` - edit a photo
-+ `DELETE /api/photos/:id` - remove a photo
+### `posts`
++ `GET /api/posts` - returns relevant photos (filtered by `data`/`params`)
++ `GET /api/posts/:id` - returns photo
++ `POST /api/posts` - creates a photo
++ `PATCH /api/posts/:id` - edit a photo
++ `DELETE /api/posts/:id` - remove a photo
 
 ### `likes`
 + `POST /api/likes` - like a photo or a comment
