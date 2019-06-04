@@ -26,13 +26,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `ProfileComponent`
   + `UserPhotoIndex`
     + `UserPhotoIndexItem`
-+ `/photos/new`
-  + `PhotoSubmissionForm`
-+ `/photos/:photoId`
++ `/posts/new`
+  + `PostSubmissionForm`
++ `/posts/:postId`
   + `PhotoShow`
      + `AddCommentForm`
-+ `/photos/:photoId/edit`
-  + `PhotoForm`
++ `/posts/:postId/edit`
+  + `PostForm`
 ## Still not done will finalize by today - EJ 5/27/2019
 /*-----BONUS-------*/
 + `/stories/new`
