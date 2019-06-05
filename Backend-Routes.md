@@ -27,10 +27,10 @@
 + `DELETE /api/likes` - unlike a photo or a comment
 
 ### `comments`
-+ `POST /api/photos/:photo_id/comments` - comment on a photo
-+ `UPDATE /api/photos/:photo_id/comments/:id` - edit a commented photo
++ `POST /api/posts/:post_id/comments` - comment on a photo
++ `UPDATE /api/posts/:post_id/comments/:id` - edit a commented photo
 TBD^^^
-+ `DELETE /api/photos/:photo_id/comments` - delete a comment on a photo
++ `DELETE /api/posts/:post_id/comments` - delete a comment on a photo
 
 /*-----BONUS-------*/
 
