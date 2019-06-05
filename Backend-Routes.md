@@ -28,7 +28,7 @@
 
 ### `comments`
 + `POST /api/posts/:post_id/comments` - comment on a photo
-+ `UPDATE /api/posts/:post_id/comments/:id` - edit a commented photo
++ `UPDATE /api/posts/:post_id/comments/:id` - edit a comment
 TBD^^^
 + `DELETE /api/posts/:post_id/comments` - delete a comment on a photo
 
