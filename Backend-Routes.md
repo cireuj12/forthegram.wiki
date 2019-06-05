@@ -16,21 +16,21 @@
 + `DELETE /api/session` - log out
 
 ### `posts`
-+ `GET /api/posts` - returns relevant photos (filtered by `data`/`params`)
-+ `GET /api/posts/:id` - returns photo
-+ `POST /api/posts` - creates a photo
-+ `PATCH /api/posts/:id` - edit a photo
-+ `DELETE /api/posts/:id` - remove a photo
++ `GET /api/posts` - returns relevant posts (filtered by `data`/`params`)
++ `GET /api/posts/:id` - returns posts
++ `POST /api/posts` - creates a posts
++ `PATCH /api/posts/:id` - edit a post
++ `DELETE /api/posts/:id` - remove a post
 
 ### `likes`
 + `POST /api/likes` - like a photo or a comment
 + `DELETE /api/likes` - unlike a photo or a comment
 
 ### `comments`
-+ `POST /api/posts/:post_id/comments` - comment on a photo
-+ `UPDATE /api/posts/:post_id/comments/:id` - edit a comment
-TBD^^^
-+ `DELETE /api/posts/:post_id/comments` - delete a comment on a photo
++ `GET /api/posts/:post_id/comments` - return all the comments on a post
++ `POST /api/posts/:post_id/comments` - comment on a post
++ `UPDATE /api/posts/:post_id/comments/:id` - edit a comment on a post
++ `DELETE /api/posts/:post_id/comments` - delete a comment on a post
 
 /*-----BONUS-------*/
 
