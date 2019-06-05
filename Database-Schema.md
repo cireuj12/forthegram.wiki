@@ -27,12 +27,13 @@ Need to add associations and polymorphic assocations
 renamed from photos
 + `author_id` references `users`
 + index on `author_id`
++ `post` belongs to an author
   
 ## `comments`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `body   `         | text      | not null, indexed, foreign key |
+| `body   `         | text      | not null|
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `photo_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
@@ -42,6 +43,9 @@ renamed from photos
 + `photo_id` references `photo`
 + index on `[:user_id]
 + index on `[:photo_id]
++ `comment` belongs to a `user`
++ `comment` belongs to a `post`
++ `comment has many likes`
 
 ## `likes`
 | column name       | data type | details                        |
