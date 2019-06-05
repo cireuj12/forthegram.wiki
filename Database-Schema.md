@@ -35,7 +35,7 @@ renamed from photos
 | `id`              | integer   | not null, primary key          |
 | `body   `         | text      | not null|
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `photo_id`        | integer   | not null, indexed, foreign key |             
+| `post_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
