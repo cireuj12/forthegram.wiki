@@ -19,4 +19,4 @@ __proto__: Object`
 
 ### 6/5/2019
 * Warning: Each child in a list should have a unique "key" prop.
-* Moved the key={post.id} which is a reference that react needs into the actual div in `<div className="index-container" key={post.id}>` instead of in ` <PostIndexItem post={post}/> </div> `
+  * Moved the key={post.id} which is a reference that react needs into the actual div in `<div className="index-container" key={post.id}>` instead of in ` <PostIndexItem post={post}/> </div> `
