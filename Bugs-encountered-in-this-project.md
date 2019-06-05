@@ -16,3 +16,7 @@ __proto__: Object
 __proto__: Object`
   * The issue was not in the reducers, but it was in the _users  partial for the json jbuilder. I was not extracting :id and it was missing in `json.extract! user, :id, :username, :email`
   * Fixed the issue where the splash sign up page was still loading in the login page
+
+### 6/5/2019
+* Warning: Each child in a list should have a unique "key" prop.
+* Moved the key={post.id} which is a reference that react needs into the actual div in `<div className="index-container" key={post.id}>` instead of in ` <PostIndexItem post={post}/> </div> `
