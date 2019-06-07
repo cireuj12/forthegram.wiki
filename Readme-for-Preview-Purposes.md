@@ -14,7 +14,7 @@ Here is the working Demo of the site : http://forthegram1.herokuapp.com/
 
 ## Table of Contents
 
-* Features
+* [Features](#features)
 * Screenshots and Examples
 * Technologies Used
 * In depth analysis of Features Used
