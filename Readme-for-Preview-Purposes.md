@@ -16,7 +16,12 @@ Here is the working Demo of the site : http://forthegram1.herokuapp.com/
 
 * Features
 * Screenshots and Examples
-* 
+* Technologies Used
+* In depth analysis of Features Used
+* State
+* Components
+* FAQ
+* Future Features to be implemented
 
 ## Features
 * A secure User Authentication System that employs both front and back end protection
