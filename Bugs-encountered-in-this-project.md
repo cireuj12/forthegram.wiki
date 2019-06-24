@@ -25,3 +25,4 @@ __proto__: Object`
 
 ### 6/24/2019
 * PostsReducer cannot read property id of undefined, because of {post} upon createPost
+* The promise comment that is returned from the CreateCommentAjax call is returned as undefined
