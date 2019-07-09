@@ -65,9 +65,14 @@ renamed from photos
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `follower_id`     | integer   | not null, indexed, foreign key |        
+| `follower_id`     | integer   | not null, indexed, foreign key |
+| `following_id`    | integer   | not null, indexed, foreign key |     
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++`follower_id` references `users` - the user that will follow
++`following_id` references `users` - the user that is getting followed
++ index on [:follower_id, :following_id], unique: true
 
 // We don't need a separate index for `photo_id` or `user_id` because the first index adds it for us. <br>
 // Why? <br>
