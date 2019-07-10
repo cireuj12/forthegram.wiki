@@ -74,8 +74,6 @@ renamed from photos
 +`following_id` references `users` - the user that is getting followed
 + index on [:follower_id, :following_id], unique: true
 
-// We don't need a separate index for `photo_id` or `user_id` because the first index adds it for us. <br>
-// Why? <br>
 // Instagram allows for likes on comments <br>
 // Instagram also allows for replies to comments that look nested, **but** are actually not <br>
 
